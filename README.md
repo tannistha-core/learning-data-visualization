@@ -1,3 +1,3 @@
-#Data Visualization Practice
+# 📊 Data Visualization Practice
 
-A collection of Jupyter notebooks documenting my learning and practice with Python data visualization.
+A collection of Jupyter Notebooks documenting my learning and practice with Python Data Visualization.
